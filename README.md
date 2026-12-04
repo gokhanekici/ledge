@@ -67,19 +67,32 @@ against a public key built into the app, and it works on up to three Macs.
 ## Requirements
 
 - macOS 13 Ventura or later
+- Apple Silicon (M1 or later). 1.0 is built for Apple Silicon; an Intel build is
+  on the way and will be a free update.
 - A Mac with a multitouch trackpad (haptics need a Force Touch trackpad)
 - Accessibility permission, granted once. Ledge asks on first launch.
 
 ## Install
 
-The first release is being notarised; the download link lands in this section
-when it ships. A Homebrew cask is planned:
+Download the disk image, open it, and drag **Ledge** into your Applications
+folder:
+
+**[Download Ledge 1.0.0](https://github.com/gokhanekici/ledge/releases/latest)** · 881 KB · macOS 13+ on Apple Silicon
+
+The app is signed with a Developer ID certificate and notarized by Apple, so the
+first launch shows the ordinary "downloaded from the internet" confirmation and
+nothing more. The checksum is in the release notes if you want to verify the
+file you got.
+
+Then allow Accessibility in **System Settings › Privacy & Security ›
+Accessibility**. A trackpad gesture cannot be read without it — that is a macOS
+rule, not a Ledge one.
+
+A Homebrew cask is planned:
 
 ```bash
 brew install --cask ledge
 ```
-
-Until then the app is built from the private development repository.
 
 ## Privacy
 
