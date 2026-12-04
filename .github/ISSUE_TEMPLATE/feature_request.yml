@@ -1,0 +1,49 @@
+name: Feature request
+description: A gesture, an edge or a behaviour you are missing.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ledge is deliberately small: one finger on an edge, nothing else changes.
+        Requests that fit that idea have the best chance. A request for a gesture
+        that would fight a macOS gesture usually will not.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you doing today instead?
+      description: The everyday annoyance, not the solution. It is easier to judge a problem than a design.
+      placeholder: |
+        I keep my Mac in clamshell mode with an external monitor whose brightness
+        does not answer to Ledge, so I open the display menu several times a day.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like Ledge to do
+      placeholder: |
+        Let a corner run a Shortcut that I already use for the display menu.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything you tried
+      description: Another app, a Shortcut, an Automator service, a keyboard shortcut.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Would this be a free or a Pro feature, in your view?
+      options:
+        - "Free"
+        - "Pro"
+        - "Not sure — your call"
+    validations:
+      required: false

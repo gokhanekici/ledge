@@ -1,0 +1,27 @@
+# Changelog
+
+Newest first. Dates are release dates. Planned work is not listed here until it
+ships, so this file stays a record of what exists rather than what might.
+
+## 1.0 — December 2026
+
+The first release.
+
+- Volume from the right trackpad edge, brightness from the left.
+- Haptic feedback on every step, with the native volume and brightness indicator
+  following the finger.
+- Fine control: hold a modifier while sliding for increments a quarter the size.
+- Bottom-quarter edge region, so the middle of the edge stays out of the way.
+- Swap sides, so brightness can live on the right.
+- Three-finger tap for a middle click.
+- Optional hold-to-slide modifier, so a stray finger never changes anything.
+- Cursor freeze while a gesture is in progress.
+- External display brightness over DDC/CI.
+- Configurable top and bottom edges: switch apps, scrub video, keyboard
+  backlight or media.
+- Corner actions on a double tap: mute, screenshot, open an app, open a URL, run
+  a Shortcut, lock the screen, show the desktop, Mission Control or sleep.
+- Pause Ledge while a chosen app is frontmost.
+- Menu bar only: no Dock icon, no windows in the way.
+- Five languages: English, Türkçe, Deutsch, Español, Русский.
+- Offline licence keys, up to three Macs, and a 14-day trial without an account.

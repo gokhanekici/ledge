@@ -1,0 +1,15 @@
+Copyright © 2026 Gökhan Ekici. All rights reserved.
+
+Ledge is proprietary software. This repository is not open source.
+
+No permission is granted to copy, modify, merge, publish, distribute,
+sublicense or sell the application, its source code, its icon or its
+documentation, except as set out in the End User Licence Agreement in
+EULA.md.
+
+A licence to *use* the compiled application is granted by that agreement,
+not by this repository. The repository is published so the app can be
+downloaded, documented and supported; nothing here should be read as
+granting a licence to any source code.
+
+Ledge links only against frameworks that ship with macOS.

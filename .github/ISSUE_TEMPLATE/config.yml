@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something does not work — read this first
+    url: https://github.com/gokhanekici/ledge/blob/main/SUPPORT.md
+    about: Four causes explain most reports. Accessibility after an update is the first.
+  - name: Licence, refund or lost key
+    url: https://ledge.gokhanekici.dev/refund.html
+    about: Refunds are 14 days, no questions. Private questions go to feedback@gokhanekici.dev.
+  - name: Security report
+    url: https://github.com/gokhanekici/ledge/security/policy
+    about: Please do not open a public issue for a security problem.
