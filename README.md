@@ -77,7 +77,7 @@ against a public key built into the app, and it works on up to three Macs.
 Download the disk image, open it, and drag **Ledge** into your Applications
 folder:
 
-**[Download Ledge 1.0.1](https://github.com/gokhanekici/ledge/releases/latest)** · 884 KB · macOS 13+ on Apple Silicon
+**[Download Ledge 1.0.2](https://github.com/gokhanekici/ledge/releases/latest)** · 900 KB · macOS 13+ on Apple Silicon
 
 The app is signed with a Developer ID certificate and notarized by Apple, so the
 first launch shows the ordinary "downloaded from the internet" confirmation and

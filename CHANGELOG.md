@@ -3,6 +3,14 @@
 Newest first. Dates are release dates. Planned work is not listed here until it
 ships, so this file stays a record of what exists rather than what might.
 
+## 1.0.2 — December 2026
+
+- Ledge now looks for updates on its own: shortly after launch, then once a day.
+  It speaks only when there is something newer, never raises the same version
+  twice, and skips the request entirely if the last check was in the previous
+  twenty hours.
+- "Check for Updates…" still answers the moment you ask it.
+
 ## 1.0.1 — December 2026
 
 - A palm or a wrist resting on an edge no longer changes the volume or the
