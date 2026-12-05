@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/gokhanekici/ledge/releases/download/v1.0.0/Ledge-1.0.0.dmg",
-  "notes": "The first release: volume from the right edge, brightness from the left, haptic steps, and corner actions."
+  "version": "1.0.1",
+  "url": "https://github.com/gokhanekici/ledge/releases/download/v1.0.1/Ledge-1.0.1.dmg",
+  "notes": "A palm or wrist resting on an edge no longer changes the volume or the brightness, and the edges stay quiet while you type."
 }

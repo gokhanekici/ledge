@@ -3,6 +3,14 @@
 Newest first. Dates are release dates. Planned work is not listed here until it
 ships, so this file stays a record of what exists rather than what might.
 
+## 1.0.1 — December 2026
+
+- A palm or a wrist resting on an edge no longer changes the volume or the
+  brightness. Ledge measures how large every contact is and ignores anything
+  palm-sized until the trackpad is empty again.
+- Edge gestures stay quiet while you type: a key press in the last half second
+  holds the edges closed, so reaching for the keyboard does not fire a slide.
+
 ## 1.0 — December 2026
 
 The first release.

@@ -67,7 +67,7 @@ against a public key built into the app, and it works on up to three Macs.
 ## Requirements
 
 - macOS 13 Ventura or later
-- Apple Silicon (M1 or later). 1.0 is built for Apple Silicon; an Intel build is
+- Apple Silicon (M1 or later). Ledge is built for Apple Silicon; an Intel build is
   on the way and will be a free update.
 - A Mac with a multitouch trackpad (haptics need a Force Touch trackpad)
 - Accessibility permission, granted once. Ledge asks on first launch.
@@ -77,7 +77,7 @@ against a public key built into the app, and it works on up to three Macs.
 Download the disk image, open it, and drag **Ledge** into your Applications
 folder:
 
-**[Download Ledge 1.0.0](https://github.com/gokhanekici/ledge/releases/latest)** · 881 KB · macOS 13+ on Apple Silicon
+**[Download Ledge 1.0.1](https://github.com/gokhanekici/ledge/releases/latest)** · 884 KB · macOS 13+ on Apple Silicon
 
 The app is signed with a Developer ID certificate and notarized by Apple, so the
 first launch shows the ordinary "downloaded from the internet" confirmation and
