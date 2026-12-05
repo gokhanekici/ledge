@@ -1,0 +1,49 @@
+# Publishes the number the home page shows under the Download button.
+#
+# GitHub counts every download of a release asset, so the count needs no
+# visitor measurement of any kind: no JavaScript on the page talks to an
+# analytics service, and nobody is identified. Summing it here, once a day,
+# keeps that number readable from both repositories without an API token in
+# the browser (an unauthenticated client would be rate limited after 60 views
+# an hour).
+
+name: Download count
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # once a day, 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sum the release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/releases?per_page=100" \
+            --paginate > /tmp/releases.json
+          python3 tools/downloads.py /tmp/releases.json > /tmp/downloads.json
+          cat /tmp/downloads.json
+
+      - name: Commit only when the number moved
+        run: |
+          old="$(python3 -c 'import json; print(json.load(open("docs/downloads.json"))["total"])' 2>/dev/null || echo -1)"
+          new="$(python3 -c 'import json; print(json.load(open("/tmp/downloads.json"))["total"])')"
+          if [ "$old" = "$new" ]; then
+            echo "unchanged at $new"
+            exit 0
+          fi
+          cp /tmp/downloads.json docs/downloads.json
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/downloads.json
+          git commit -m "Update the download count"
+          git push
+          echo "$old → $new"
