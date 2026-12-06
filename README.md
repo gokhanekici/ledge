@@ -77,7 +77,7 @@ against a public key built into the app, and it works on up to three Macs.
 Download the disk image, open it, and drag **Ledge** into your Applications
 folder:
 
-**[Download Ledge 1.0.2](https://github.com/gokhanekici/ledge/releases/latest)** · 900 KB · macOS 13+ on Apple Silicon
+**[Download the latest release](https://github.com/gokhanekici/ledge/releases/latest)** · under 1 MB · macOS 13+ on Apple Silicon
 
 The app is signed with a Developer ID certificate and notarized by Apple, so the
 first launch shows the ordinary "downloaded from the internet" confirmation and
@@ -88,11 +88,15 @@ Then allow Accessibility in **System Settings › Privacy & Security ›
 Accessibility**. A trackpad gesture cannot be read without it — that is a macOS
 rule, not a Ledge one.
 
-A Homebrew cask is planned:
+Or with Homebrew, which also handles the upgrade:
 
 ```bash
-brew install --cask ledge
+brew install --cask gokhanekici/ledge/ledge
 ```
+
+The tap ([homebrew-ledge](https://github.com/gokhanekici/homebrew-ledge)) reads
+the same release feed the app does, so a new version reaches it without anyone
+editing a file. `brew upgrade --cask ledge` is then the whole upgrade.
 
 ## Privacy
 
