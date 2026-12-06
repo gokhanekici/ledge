@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/gokhanekici/ledge/releases/download/v1.0.2/Ledge-1.0.2.dmg",
-  "notes": "Ledge now checks for updates on its own, once a day, and speaks only when there is something newer."
+  "version": "1.0.3",
+  "url": "https://github.com/gokhanekici/ledge/releases/download/v1.0.3/Ledge-1.0.3.dmg",
+  "notes": "Fixes a crash at launch on Macs that list more than one multitouch device, such as a trackpad with a Magic Mouse beside it."
 }

@@ -3,6 +3,15 @@
 Newest first. Dates are release dates. Planned work is not listed here until it
 ships, so this file stays a record of what exists rather than what might.
 
+## 1.0.3 — December 2026
+
+- Ledge no longer quits at launch on a Mac that lists more than one multitouch
+  device; a trackpad with a Magic Mouse beside it is the usual pair. The app
+  asked the private framework for a device id that current macOS does not
+  answer, and died in the asking, so no menu bar icon ever appeared.
+- Haptics come from the trackpad's own actuator. A device without one is
+  skipped, and when no device offers one the system cue stands in.
+
 ## 1.0.2 — December 2026
 
 - Ledge now looks for updates on its own: shortly after launch, then once a day.
