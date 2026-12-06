@@ -3,6 +3,19 @@
 Newest first. Dates are release dates. Planned work is not listed here until it
 ships, so this file stays a record of what exists rather than what might.
 
+## 1.0.4 — December 2026
+
+- Ledge notices the launch that crashed. When a crash report from a previous
+  launch is newer than the last one you told it about, a row appears at the top
+  of the menu and a card at the top of Settings › Feedback, because a launch that
+  dies cannot report itself and the next launch is the only witness left.
+- Save Diagnostics… (or Collect… in Settings › Feedback) writes one text file to
+  the Desktop: this Mac and model, the build with its signature and Gatekeeper
+  verdict, whether Accessibility is granted, other copies of the app, the update
+  feed, the recent crash reports with the frames of the thread that died, and the
+  last half hour of Ledge's own log. It opens a Mail draft with the file already
+  attached. Nothing is uploaded, and no new permission is asked for.
+
 ## 1.0.3 — December 2026
 
 - Ledge no longer quits at launch on a Mac that lists more than one multitouch
