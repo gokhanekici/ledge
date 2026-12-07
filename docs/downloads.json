@@ -1,6 +1,6 @@
 {
-  "total": 20,
-  "updated": "2026-12-06T17:04:51Z",
+  "total": 22,
+  "updated": "2026-12-07T15:39:13Z",
   "releases": [
     {
       "version": "v1.0.0",
@@ -16,11 +16,11 @@
     },
     {
       "version": "v1.0.3",
-      "downloads": 3
+      "downloads": 4
     },
     {
       "version": "v1.0.4",
-      "downloads": 0
+      "downloads": 1
     }
   ]
 }
